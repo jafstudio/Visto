@@ -1,0 +1,45 @@
+{
+  "name": "jaf-visto",
+  "version": "1.0.0",
+  "description": "Open-source message broker that helps programs and services exchange data asynchronously.",
+  "keywords": [
+    "message-broker",
+    "message-queue",
+    "messaging",
+    "event-streaming",
+    "pubsub",
+    "distributed-systems",
+    "commit-log",
+    "broker",
+    "raft",
+    "nodejs"
+  ],
+  "license": "Apache-2.0",
+  "author": "JafStudio",
+  "type": "commonjs",
+  "main": "./main.js",
+  "exports": {
+    ".": "./main.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "visto": "./main.js"
+  },
+  "files": [
+    "*.js"
+  ],
+  "scripts": {
+    "start": "node main.js start",
+    "stop": "node main.js stop",
+    "init": "node main.js init",
+    "doctor": "node main.js doctor",
+    "produce": "node main.js produce",
+    "consume": "node main.js consume",
+    "cli": "node main.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
